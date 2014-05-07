@@ -8,7 +8,6 @@ In Mapsui we completely seperated drawing from fetching data. The renderer only 
 
 
 ![mapsui async fetching architecture](https://raw.githubusercontent.com/pauldendulk/Mapsui/master/Docs/Images/brutile_fetcher.png)
-
 ## The async data fetcher architecture
 
 The diagram above shows how Mapsui's data fetcher works. The data fetcher runs on a background thread. The UI and Fetcher communicate through non blocking messages. Whenever the user pans or zooms a View Changed message is sent to the Fetcher. Whenever new data arrives a Data Changed message is sent to the UI so that it knows it should redraw the map. The fetcher dumps incoming data into a cache. The UI renderer retrieves whatever is needed from that cache when rendering.
