@@ -6,7 +6,8 @@ This experience can be improved by drawing a buffer of the previous image during
 
 In Mapsui we completely seperated drawing from fetching data. The renderer only renders the data it has available in memory at that instant. The fetcher runs on a background thread receives messages from the UI thread telling it what to fetch.
 
-brutile_fetcher.png
+
+![mapsui async fetching architecture](https://raw.githubusercontent.com/pauldendulk/Mapsui/master/Docs/Images/brutile_fetcher.png)
 
 ## The async data fetcher architecture
 
