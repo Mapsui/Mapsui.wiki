@@ -1,6 +1,6 @@
 It is not easy to write proper unit tests for rendering. You could compare the output of the rendering to the expected output but often such tests are too detailed. If you compare bitmaps or vector formats the smallest changes can lead to a change in output while it is the bigger picture of how the image looks that matters. Often a human observer needs to judge weather a change in output is valid.
 
-What we are using for Mapsui.Rendering.Gdi is a combination of two types of testing. You can run it: 
+What we are using for Mapsui.Rendering.Gdi is a combination of two types of testing: 
 - **Unit Tests**. In that case it will render the output of a test to a bitmap and compare that bitmap to a bitmap that was previously generated.
 - **Visual Tests**. If you run the test project as an application it will draw the output of the unit test samples to the screen. You can toggle through the images by pressing enter.
 
