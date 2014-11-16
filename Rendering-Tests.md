@@ -4,7 +4,7 @@ What we are using for Mapsui.Rendering.Gdi is a combination of two types of test
 - **Unit Tests**. In that case it will render the output of a test to a bitmap and compare that bitmap to a bitmap that was previously generated.
 - **Visual Tests**. If you run the test project as an application it will draw the output of the unit test samples to the screen. You can toggle through the images by pressing enter.
 
-'unit tests' are useful during refactoring when you expect no changed. Visual tests are useful when you are working on a change in how the image should look.
+Unit tests are useful during refactoring when you expect no changed. Visual tests are useful when you are working on a change in how the image should look.
 
 ##Working with the unit test images
 The generated images are written to:
