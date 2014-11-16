@@ -20,8 +20,8 @@ Right now (16 nov 2014) only Gdi rendering has both tests. This is a list of all
 - Mapsui.Rendering.Gdi - unit tests and visual tests
 - Mapsui.Rendering.iOS - none (will probably be replaced with Mapsui.Rendering.OpenTK-iOS)
 - Mapsui.Rendering.OpenTK - visual tests, no unit tests because cannot render to bitmap yet
-- Mapsui.Rendering.OpenTK-A - none, and perhaps needs none is regular one suffices.
-- Mapsui.Rendering.OpenTK-iOS - none, and perhaps needs none is regular one suffices.
+- Mapsui.Rendering.OpenTK-A - none, and perhaps needs none if regular one suffices.
+- Mapsui.Rendering.OpenTK-iOS - none, and perhaps needs none if regular one suffices.
 - Mapsui.Rendering.Xaml - unit tests
 - Mapsui.Rendering.Xaml-SL - none, not investing it this. WPF suffices. 
 - Mapsui.Rendering.Xaml-W8 - none but might need it at some point 
