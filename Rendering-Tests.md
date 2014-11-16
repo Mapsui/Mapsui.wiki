@@ -4,15 +4,15 @@ What we are using for Mapsui.Rendering.Gdi is a combination of two types of test
 - **Unit Tests**. In that case it will render the output of a test to a bitmap and compare that bitmap to a bitmap that was previously generated.
 - **Visual Tests**. If you run the test project as an application it will draw the output of the unit test samples to the screen. You can toggle through the images by pressing enter.
 
-Unit tests are useful during refactoring when you expect no changed. Visual tests are useful when you are working on a change in how the image should look.
+Unit tests are useful during refactoring when you expect no changes. Visual tests are useful when you are working on a change in the rendering output.
 
 ##Working with the unit test images
 The generated images are written to:
-    {test project folder}\bin\Debug\Resources\Images\Generated\
+    ```{test project folder}\bin\Debug\Resources\Images\Generated\```
 Those will be compared to the original images in:
-    {test project folder}\bin\Debug\Resources\Images\Original\
+    ```{test project folder}\bin\Debug\Resources\Images\Original\```
 If after code changes there are expected changes in the generated files they should be committed to git so they need to be copied to:
-    {test project folder}\Resources\Images\Original\
+    ```{test project folder}\Resources\Images\Original\```
 
 ##State of the rendering tests
 Right now (16 nov 2014) only Gdi rendering has both tests. This is a list of all the renderers and the state of their tests:
