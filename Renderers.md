@@ -22,6 +22,6 @@ These are all renderers:
 - Xamarin iOS: Mapsui.Rendering.iOS  - Old, not complete
 - Xamarin iOS: Mapsui.Rendering.OpenTK-iOS - New, no labels or polygons, OpenTK reuse
 
-OpenTK was later introduced as a solution that would work for multiple platforms. There is not that much support for OpenTK though and it is hard to find samples. Initially it was developed by Xamarin itself but now it is it on it's own. There seems to be somewhat of a revival though judging from the gitter activity. 
+OpenTK was later introduced as a solution that would work for multiple platforms. The development is of OpenTK has slowed down though and it is hard to find samples. Initially it was adopted by Xamarin but they disbanded it again. Currently development seems to pick up again judging from the gitter activity.
 
 An alternative would be SkiaSharp.
