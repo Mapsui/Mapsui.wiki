@@ -1,4 +1,4 @@
-Mapsui is mapping component. This page will show you the steps to add a Mapsui map to your WPF application.
+Mapsui is mapping component. This page will show the steps to add a Mapsui map to your WPF application.
 
 Start a new WPF application in Visual Studio.
 
