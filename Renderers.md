@@ -6,7 +6,8 @@ There are four supported platforms:
 - Windows Desktop
 - Windows Store
 - Xamarin Android
-- Xamarin iOS  
+- Xamarin iOS
+You would expect just one renderer for each platform, or better, one renderer compiled for all platforms.
 
 Note, Xamarin.Forms is not supported but is on the wish list.
 
