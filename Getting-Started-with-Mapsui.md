@@ -1,6 +1,6 @@
 Mapsui is mapping component. This page will show the steps to add a Mapsui map to your WPF application.
 
-Start a new WPF application in Visual Studio.
+1) Start a new WPF application in Visual Studio.
 
 In the package manager console type:
 ```
