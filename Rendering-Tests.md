@@ -22,14 +22,14 @@ If after code changes there are expected changes in the generated files they sho
 
 ##State of the rendering tests
 Right now (16 nov 2014) only Gdi rendering has both tests. This is a list of all the renderers and the state of their tests:
-- Mapsui.Rendering.Android - none (will probably be replaced with Mapsui.Rendering.OpenTK-A)
+- Mapsui.Rendering.Xaml - unit tests
+- Mapsui.Rendering.Xaml-UA - none but might need it at some point 
 - Mapsui.Rendering.Gdi - unit tests and visual tests
-- Mapsui.Rendering.iOS - none (will probably be replaced with Mapsui.Rendering.OpenTK-iOS)
+- Mapsui.Rendering.Android - none (might be replaced with Mapsui.Rendering.OpenTK-A)
+- Mapsui.Rendering.iOS - none (might be replaced with Mapsui.Rendering.OpenTK-iOS)
 - Mapsui.Rendering.OpenTK - visual tests, no unit tests because cannot render to bitmap yet
 - Mapsui.Rendering.OpenTK-A - none, and perhaps needs none if regular one suffices.
 - Mapsui.Rendering.OpenTK-iOS - none, and perhaps needs none if regular one suffices.
-- Mapsui.Rendering.Xaml - unit tests
-- Mapsui.Rendering.Xaml-UA - none but might need it at some point 
 
 What is most needed right now:
 - Visual tests in Mapsui.Rendering.Xaml.Tests.
