@@ -1,3 +1,30 @@
-Mapsui is mapping component. This page will show you the steps to add a Mapsui map to your application.
+Mapsui is mapping component. This page will show you the steps to add a Mapsui map to your WPF application.
+
+Start a new WPF application in Visual Studio.
+
+In the package manager console type:
+```
+Install-Package Mapsui
+```
+
+These assemblies are added to your project:
+- Mapsui.UI.Xaml - The assembly that contains the MapControl that you are going to use
+- Mapsui.Rendering.Xaml - The renderer used by the MapControl
+- Mapsui and Mapsui.Geometries - The Mapsui core assemblies.
+- BruTile - Used for Mapsui's tile layers
+- NewtonSoft.Json - Everybody needs it
+
+In WpfApplication1.MainWindow.xaml add this in the Grid element:
+```
+<xaml:MapControl Name="MyMapControl"></xaml:MapControl>
+```
+And add the namespace: ```xmlns:xaml="clr-namespace:Mapsui.UI.Xaml;assembly=Mapsui.UI.Xaml"```
+
+In WpfApplication1.MainWindow.xaml.cs add in the constructor:
+```
+MyMapControl.Map.Layers.Add(new TileLayer(KnownTileSources.Create()));
+```
+And add the namespaces: ```using BruTile.Predefined; using Mapsui.Layers; ```
+
 
 
