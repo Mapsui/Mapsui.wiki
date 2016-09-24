@@ -8,7 +8,7 @@ There are four platforms we support:
 - Xamarin Android
 - Xamarin iOS  
 
-Note, Xamarin.Forms is not supported.
+Note, Xamarin.Forms is not supported but is on my wish list.
 
 These are all renderers:
 - Windows Desktop: Mapsui.Rendering.Xaml - Most complete. Most used
