@@ -29,13 +29,11 @@ Right now (16 nov 2014) only Gdi rendering has both tests. This is a list of all
 - Mapsui.Rendering.OpenTK-A - none, and perhaps needs none if regular one suffices.
 - Mapsui.Rendering.OpenTK-iOS - none, and perhaps needs none if regular one suffices.
 - Mapsui.Rendering.Xaml - unit tests
-- Mapsui.Rendering.Xaml-SL - none, not investing it this. WPF suffices. 
-- Mapsui.Rendering.Xaml-W8 - none but might need it at some point 
-- Mapsui.Rendering.Xaml-WP8 - none (This is Windows Phone Silverlight which will be replace with Windows Phone)
+- Mapsui.Rendering.Xaml-UA - none but might need it at some point 
 
-What I need most:
+What is most needed right now:
 - Visual tests in Mapsui.Rendering.Xaml.Tests.
-- Rendering to bitmap for OpenTK to allow unit tests.
+- Rendering to bitmap for OpenTK to allow unit test (update, this works for Android: http://stackoverflow.com/a/33844717/85325)
 
 
 
