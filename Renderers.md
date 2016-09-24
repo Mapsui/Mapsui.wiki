@@ -2,7 +2,7 @@
 
 There are many renderers at the moment. This is in part because we support multiple platforms but also because some are work in progress.
 
-There are four platforms we support:
+There are four supported platforms:
 - Windows Desktop
 - Windows Store
 - Xamarin Android
