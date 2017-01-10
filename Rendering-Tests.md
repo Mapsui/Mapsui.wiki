@@ -1,6 +1,6 @@
 Testing the renderers in done in two ways.
 
-1. Unit tests that compare the output to previous results.
+1. Unit tests that compare the current output to previous output.
 2. Visual inspection.
 
 Unit tests are useful during refactoring when you expect no changes. Visual tests are useful when you are working on a change in the rendering output.
