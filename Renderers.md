@@ -8,14 +8,8 @@ There are four supported platforms:
 - Xamarin Android
 - Xamarin iOS
 
-List of renderer projects:
-- PCL used in Uwp, iOS and Android: Mapsui.Rendering.Skia-PCL - New, Quite complete.
-- Windows Wpf: Mapsui.Rendering.Skia - New, Quite complete.
-- Windows Wpf: Mapsui.Rendering.Xaml - Stable, Most complete. Most used.
-- Windows Wpf: Mapsui.Rendering.OpenTK - Old, not complete.
-- Xamarin Android: Mapsui.Rendering.Android - Old, not complete.
-- Xamarin Android: Mapsui.Rendering.OpenTK-A - Old, not complete.
-- Xamarin iOS: Mapsui.Rendering.iOS  - Old, not complete.
-- Xamarin iOS: Mapsui.Rendering.OpenTK-iOS - Old, not complete.
+Current renderers:
+- Skia: **Mapsui.Rendering.Skia** PCL. Used in Wpf, Uwp, iOS and Android:  - New, Quite complete.
+- Wpf: **Mapsui.Rendering.Xaml** - Used only in Wpf. Stable, Most complete. Most used.
 
 Note, Xamarin.Forms is not supported but is on the wish list.
