@@ -10,6 +10,6 @@ There are four supported platforms:
 
 Current renderers:
 - Skia: **Mapsui.Rendering.Skia** PCL. Used in Wpf, Uwp, iOS and Android:  - New, Quite complete.
-- Wpf: **Mapsui.Rendering.Xaml** - Used only in Wpf. Stable, Most complete. Most used.
+- Wpf: **Mapsui.Rendering.Xaml**. Used only in Wpf. Stable, Most complete. Most used.
 
 Note, Xamarin.Forms is not supported but is on the wish list.
