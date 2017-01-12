@@ -13,7 +13,8 @@ These assemblies are added to your project:
 - Mapsui.UI.Xaml - The assembly that contains the MapControl that you are going to use
 - Mapsui.Rendering.Xaml - The renderer used by the MapControl
 - Mapsui.Rendering.Skia - The alternative renderer used by the MapControl
-- Mapsui and Mapsui.Geometries - The Mapsui core assemblies.
+- Mapsui - The core assembly.
+- Mapsui.Geometries - The geometries used by Mapsui.
 - A number of nuget dependencies
 
 ### Step 3
