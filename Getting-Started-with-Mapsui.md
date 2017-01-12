@@ -33,3 +33,7 @@ And add the namespaces: ```using BruTile.Predefined; using Mapsui.Layers; ```
 
 ### Step 5
 Run!
+
+## Samples
+There are quite a few samples in Mapsui. Run the WPF sample app (Mapsui.Samples.Wpf) in the samples folder to see them in action. Check out the Samples\Mapsui\Mapsui.Samples.Common\Maps folder for the source of all the samples. Each sample there creates a Map object that corresponds to a sample in the app.
+
