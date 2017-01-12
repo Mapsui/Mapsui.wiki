@@ -12,9 +12,9 @@ PM> Install-Package Mapsui
 These assemblies are added to your project:
 - Mapsui.UI.Xaml - The assembly that contains the MapControl that you are going to use
 - Mapsui.Rendering.Xaml - The renderer used by the MapControl
+- Mapsui.Rendering.Skia - The alternative renderer used by the MapControl
 - Mapsui and Mapsui.Geometries - The Mapsui core assemblies.
-- BruTile - Used for Mapsui's tile layers
-- NewtonSoft.Json - Everybody needs it
+- A number of nuget dependencies
 
 ### Step 3
 In WpfApplication1.MainWindow.xaml add this in the Grid element:
@@ -32,5 +32,3 @@ And add the namespaces: ```using BruTile.Predefined; using Mapsui.Layers; ```
 
 ### Step 5
 Run!
-
-
