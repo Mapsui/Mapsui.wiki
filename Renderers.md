@@ -7,10 +7,9 @@ Current renderers:
 - **Mapsui.Rendering.Xaml**. Used only in Wpf. Stable, Most complete. Most used.
 
 Skia is nearly equivalent to WPF but is lacking on a couple points:
-- Rotation of the map
-- Symbols displayed in world units (scale with the map).
-- Image brushes for polygons
-- Aligning label style
-- Labels on polygons
+- Rotation of the map. Much wanted but will need some attention so won't be there soon.
+- Symbols displayed in world units (scale with the map). This is an exotic feature.
+- Image brushes for polygons. No plans to implement this at the moment.
+- Labels on polygons. Should be added soon.
 
 Note, Xamarin.Forms is not supported but is on the wish list.
