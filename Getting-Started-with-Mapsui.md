@@ -22,7 +22,7 @@ In WpfApplication1.MainWindow.xaml add this in the Grid element:
 ```
 <xaml:MapControl Name="MyMapControl"></xaml:MapControl>
 ```
-And add the namespace: ```xmlns:xaml="clr-namespace:Mapsui.UI.Xaml;assembly=Mapsui.UI.Xaml"```
+And add the namespace: ```xmlns:xaml="clr-namespace:Mapsui.UI.Wpf;assembly=Mapsui.UI.Wpf"```
 
 ### Step 4
 In WpfApplication1.MainWindow.xaml.cs add in the constructor:
