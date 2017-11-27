@@ -7,9 +7,9 @@ Current renderers:
 - **Mapsui.Rendering.Xaml**. Used only in Wpf. Stable, Most complete. Most used.
 
 Skia is nearly equivalent to WPF but there are some differences:
-- Image brushes for polygons. 
-- Transparency on layers.
-- Symbols displayed in world units (scale with the map). This is an exotic feature.
+- Skia has no image brushes for polygons. 
+- Skia has no transparency on layers.
+- Skia has no symbols displayed in world units (scale with the map). This is an exotic feature.
 - There is a difference in the way halo symbolization is implemented. 
 - Skia vector rendering is somewhat faster
 - Skia raster rendering is somewhat blockier (higher quality is available in skia but slower in the software renderer currently used). 
