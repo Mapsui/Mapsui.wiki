@@ -16,7 +16,7 @@ https://ci.appveyor.com/nuget/mapsui
 
 And under 'manage nuget packages' select this as source on the top right.
 
-## Add an .nuget\NuGet.Config xml
+## Add a .nuget\NuGet.Config xml
 
 In you sln folder add a .nuget folder and in it a NuGet.Config file with content:
 
