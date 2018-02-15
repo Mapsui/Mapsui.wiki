@@ -8,7 +8,7 @@ There are three ways you can add this:
 nuget install-package mapsui -source https://ci.appveyor.com/nuget/mapsui -pre
 ```
 
-## Add the fee in Visual Studio
+## Add the feed in Visual Studio
 
 Add the feed in tools | options | nuget | package sources 
 
@@ -16,7 +16,8 @@ https://ci.appveyor.com/nuget/mapsui
 
 And under 'manage nuget packages' select this as source on the top right.
 
-##
+## Add an .nuget\NuGet.Config xml
+
 In you sln folder add a .nuget folder and in it a NuGet.Config file with content:
 
 ```
