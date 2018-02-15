@@ -33,3 +33,4 @@ In you sln folder add a .nuget folder and in it a NuGet.Config file with content
   </packageSources>
 </configuration>
 ```
+This way you application knows where to find and other checking out your project will get it to build without further configuration. This is the best option.
