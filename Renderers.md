@@ -1,10 +1,8 @@
 ### Renderers
 
-At the moment Skia rendering is implemented to replace all others except Xaml rendering for WPF. Skia can be used as an alternative for WPF and may replace it at some point.
-
-Current renderers:
-- **Mapsui.Rendering.Xaml**. Used only in Wpf. Stable, Most complete. Most used.
-- **Mapsui.Rendering.Skia** PCL. Used in Wpf, Uwp, iOS and Android. Newer.
+Mapsui has two renderers:
+- **Xaml**: In the Mapsui.Rendering.Xaml net . Used only in WPF. Stable and most complete. 
+- **WPF**: In the Mapsui.Rendering.Skia PCL. Use in all supported platforms. Newer.
 
 Skia is nearly equivalent to WPF but there are some differences:
 1. Skia has no image brushes for polygons. 
@@ -15,6 +13,5 @@ Skia is nearly equivalent to WPF but there are some differences:
 1. Skia does not support pen styles yet.
 1. There are probably some more differences I missed.
 
+### Check it out
 The project Mapsui.Samples.Wpf has a dropdown on the top left to select between skia and WPF rendering.
-
-Note, Xamarin.Forms is not supported but is on the wish list.
