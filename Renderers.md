@@ -1,4 +1,4 @@
-### Renderers
+## Renderers
 
 Mapsui has two renderers:
 - **Xaml** In the Mapsui.Rendering.Xaml assembly. Used only in WPF. Stable and most complete. 
