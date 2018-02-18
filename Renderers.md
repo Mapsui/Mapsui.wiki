@@ -2,7 +2,7 @@
 
 Mapsui has two renderers:
 - **Xaml** in the Mapsui.Rendering.Xaml assembly. Used only in WPF. Stable and most complete. 
-- **WPF** in the eMapsui.Rendering.Skia assembly. Used in all supported platforms. Newer.
+- **WPF** in the Mapsui.Rendering.Skia assembly. Used in all supported platforms. Newer.
 
 ### Differences
 Skia is nearly equivalent to WPF but there are some differences:
