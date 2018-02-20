@@ -21,7 +21,29 @@ Holds all information about the map like projection, layers, widgets and so on.
 
 ### Viewport
 
-Holds all information about the part of the map, that is visible on the screen like center, extent, rotation, resolution and so on.
+Holds all information about the part of the map, that is visible on the screen like center, extent, rotation, resolution and so on. It is created automatically when Map is created. You could access it Map.Viewport.
+
+#### Properties
+##### Center
+Center of the visible map as Mapsui.Geometries.Point
+##### Resolution
+Resolution of the visible part of the map. With this, you could zoom in and out.
+##### Rotation
+Rotation of the visible part of the map in degrees
+##### IsRotated
+Flag, if the map visible map is oriented to north
+##### Extent
+Extent of the visible map as Mapsui.Geometries.BoundingBox
+
+#### Methods
+##### ScreenToWorld
+Convert viewport coordinates to world coordinates
+##### WorldToScreen
+Convert world coordinates to viewport coordinates
+
+#### Events
+##### ViewportChanged
+Event, we is risen, if anything changes in the viewport
 
 ### MapControl
 
