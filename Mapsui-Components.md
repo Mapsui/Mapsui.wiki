@@ -15,9 +15,14 @@ If you install the NuGet package into your app these assemblies are added:
 
 Mapsui consists of 3 major object.
 
-- Map
+### Map 
+
 Holds all information about the map like projection, layers, widgets and so on.
-- Viewport
+
+### Viewport
+
 Holds all information about the part of the map, that is visible on the screen like center, extent, rotation, resolution and so on.
-- MapControl
+
+### MapControl
+
 Holds all information to display the viewport on the screen and to react on user actions like touches and taps. It holds a instance of the renderer too.
