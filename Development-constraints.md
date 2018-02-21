@@ -1,0 +1,22 @@
+## Development constraints
+
+When developing for Mapsui we take into account the following constraints.
+
+### Not limited to certain coordinate system
+Mapsui's Map can be in any coordinate system. If you do not specify a coordinate system in the Map and Layers it assumes they in the same coordinate system (whatever they are). Mapsui transforms these unspecified 'world-coordinates' to 'screen-coordinates' and nothing more. It is possible to setup a coordinate transformation system using Map.CRS, ILayer.CRS and ILayer.Transformation.
+
+### we strive for full implementation of the feature matrix
+These are some of the feature dimensions:
+- Renderers: WPF and Skia
+- Geometries: Point, LineString, Polygon etc.
+- Operations on Geometries: Distance, Contains.
+- Coordinate projection support
+- Style: fill color, line color, line cap, symbol opacity, symbol scale 
+If we choose to support a feature each 'cell' of the multi dimensional matrix should be supported. No surprised for the user.
+
+Currently there are holes in the matrix on some point (like differences between WPF and Skia). The current focus is to fill these holes.
+
+If this support does not seem attainable (is that proper English?) but does seem very useful we should look for ways to make Mapsui extendable 
+
+
+
