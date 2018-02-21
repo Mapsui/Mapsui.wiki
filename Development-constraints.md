@@ -19,5 +19,6 @@ Currently there are holes in the matrix on some point (like differences between 
 
 If this support does not seem attainable (is that proper English?) but does seem very useful we should look for ways to make Mapsui extendable 
 
-
+### Write clear, simple and little code
+Maintenance is enemy that can bring a project like this to a halt. We should look for ways to implement the functionality with the simplest possible code.
 
