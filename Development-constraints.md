@@ -12,6 +12,7 @@ These are some of the feature dimensions:
 - Operations on Geometries: Distance, Contains.
 - Coordinate projection support
 - Style: fill color, line color, line cap, symbol opacity, symbol scale 
+
 If we choose to support a feature each 'cell' of the multi dimensional matrix should be supported. No surprised for the user.
 
 Currently there are holes in the matrix on some point (like differences between WPF and Skia). The current focus is to fill these holes.
