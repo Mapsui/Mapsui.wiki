@@ -14,4 +14,18 @@ If you need more functionality from the MapControl you could create your own ver
 
 If you encounter breaking changes please take a look at the [release notes](https://github.com/pauldendulk/Mapsui/releases). You can check the related commits by clicking the 'x commits to masters since this release' of the **previous** release (a bit odd but that is how github works).
 
-To get started look [here](https://github.com/pauldendulk/Mapsui/wiki/Getting-Started-with-Mapsui)
+## Logging
+In Mapsui errors and warnings are logged to one static class. By listening to this with an event handler you can get some debugging information. 
+
+```
+..
+// Logger is a static class that can be accessed when you add the Mapsui core dll.
+Logger.LogDelegate += LogMethod;
+..
+
+
+        private void LogMethod(LogLevel logLevel, string message, Exception exception)
+        {
+            // todo: write to your own logger
+        }
+``` 
