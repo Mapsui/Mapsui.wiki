@@ -1,0 +1,5 @@
+At the moment of writing (15 march 2018) there is no work going on for a Mapsui 2.0, but here are some ideas of changes that could go in 2.0.
+
+- Go to .NET Standard
+- Replace ILayer.Style with an ILayer.Styles of type ICollection<IFeature> which is empty by default
+- Do not derive ILayer from IAsyncDataFetcher.
