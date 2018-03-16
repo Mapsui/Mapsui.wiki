@@ -5,3 +5,5 @@ At the moment of writing (15 march 2018) there is no work going on for a Mapsui 
 - Do not derive ILayer from IAsyncDataFetcher.
 - Use NTS for Geometries
 - Remove WPFs MapControl.ErrorMessage
+- Rename BoundingBox.GetCentroid to Centroid
+- Rename IGeometry.GetBoundingBox to BoundingBox
