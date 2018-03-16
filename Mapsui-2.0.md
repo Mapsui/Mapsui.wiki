@@ -7,3 +7,4 @@ At the moment of writing (15 march 2018) there is no work going on for a Mapsui 
 - Remove WPFs MapControl.ErrorMessage
 - Rename BoundingBox.GetCentroid to Centroid
 - Rename IGeometry.GetBoundingBox to BoundingBox
+- The Info event should go to the MapControl level
