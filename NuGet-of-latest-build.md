@@ -34,3 +34,5 @@ In you sln folder add a .nuget folder and in it a NuGet.Config file with content
 </configuration>
 ```
 This way you application knows where to find and other checking out your project will get it to build without further configuration. This is the best option.
+
+**Note**: Only the package of the latest build is available. The older packages are removed. So if you have created a project that refers to a package and someone else checks out after there has been an other build, the project will not build because the nuget package is missing. It is easy to update to the latest package, but it is good to be aware of this.
