@@ -7,7 +7,7 @@ At the moment of writing (15 march 2018) there is no work going on for a Mapsui 
 - Rename IGeometry.GetBoundingBox to BoundingBox
 - The Info event should be moved from Map to MapControl
 - Remame PanMode.None and ZoomMode.None. See question 1: https://github.com/pauldendulk/Mapsui/issues/278
-- 
+- Remove the HoverLayer method. It is not crossplatform and can affect . Add a sample to show how you could implement it with the regular MouseMove method.
 
 Mapsui 3.0
 - Go to .NET Standard
