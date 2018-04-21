@@ -7,6 +7,8 @@ Last year was focused on getting v1 more stable. This year is focused on making 
 - Show all samples in the iOS and Android projects.
 - Improve the samples. Make them smaller (single purpose). Make them look better. Add comments.
 - Start a proper documentation website.
+- Go to .NET Standard
+
 
 
 
