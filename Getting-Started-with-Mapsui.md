@@ -40,6 +40,60 @@ And add the namespaces: ```using BruTile.Predefined; using Mapsui.Layers; ```
 ### Step 5
 Run!
 
+## Mapsui Android getting started
+
+### Step 1
+
+Create 'Blank App (Android)' in Visual Studio
+
+### Step 2
+
+$ Install-Package Mapsui
+
+### Step 3
+
+In Resources/layout/Main.axml add Mapsui.UI.Android.MapControl:
+
+```
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:id="@+id/mainLayout"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <Mapsui.UI.Android.MapControl
+            android:id="@+id/mapcontrol"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </LinearLayout>
+</RelativeLayout>
+```
+### Step 4
+
+In MainActivty.cs add after SetContentView(Resource.Layout.Main):
+
+```
+protected override void OnCreate(Bundle savedInstanceState)
+{
+    base.OnCreate(savedInstanceState);
+
+    // Set our view from the "main" layout resource
+    SetContentView(Resource.Layout.Main);
+
+    var mapControl = FindViewById<MapControl>(Resource.Id.mapcontrol);
+
+    var map = new Map();
+    map.Layers.Add(OpenStreetMap.CreateTileLayer());
+    mapControl.Map = map;
+}
+```
+
+### Step 5: Run!
+
 ## Samples
 There are quite a few samples in Mapsui. Run the WPF sample app ([Mapsui.Samples.Wpf](https://github.com/pauldendulk/Mapsui/tree/master/Samples/Mapsui.Samples.Wpf)) in the samples folder to see them in action. Check out the [Samples\Mapsui\Mapsui.Samples.Common\Maps](https://github.com/pauldendulk/Mapsui/tree/master/Samples/Mapsui.Samples.Common/Maps) folder for the source of the samples. Each sample there creates a Map object that corresponds to a sample in the app.
 
