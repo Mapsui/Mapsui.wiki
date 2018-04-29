@@ -56,21 +56,15 @@ In Resources/layout/Main.axml add Mapsui.UI.Android.MapControl:
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/mainLayout"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
-    <LinearLayout
-        android:id="@+id/mainLayout"
-        android:orientation="vertical"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent">
-        <Mapsui.UI.Android.MapControl
-            android:id="@+id/mapcontrol"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent" />
-    </LinearLayout>
-</RelativeLayout>
+  <Mapsui.UI.Android.MapControl
+           android:id="@+id/mapcontrol"
+           android:layout_width="match_parent"
+           android:layout_height="match_parent" />
+</LinearLayout>
 ```
 ### Step 4
 
