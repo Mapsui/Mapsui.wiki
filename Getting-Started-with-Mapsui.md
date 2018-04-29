@@ -10,12 +10,18 @@ PM> Install-Package Mapsui
 ```
 
 These assemblies are added to your project:
-- Mapsui.UI.Xaml - The assembly that contains the MapControl that you are going to use
-- Mapsui.Rendering.Xaml - The renderer used by the MapControl
-- Mapsui.Rendering.Skia - The alternative renderer used by the MapControl
+- BruTile
+- ConcurrentHashSet
 - Mapsui - The core assembly.
-- Mapsui.Geometries - The geometries used by Mapsui.
-- A number of nuget dependencies
+- Mapsui.Geometries
+- Mapsui.Rendering.Skia - The alternative renderer used by the MapControl
+- Mapsui.Rendering.Xaml - The renderer used by the MapControl
+- Mapsui.UI.Wpf
+- Newtonsoft.Json
+- SkiaSharp
+- SkiaSharp.Svg
+- SkiaSharp.Views.Desktop
+- SkiaSharp.Views.Wpf
 
 ### Step 3
 In WpfApplication1.MainWindow.xaml add this in the Grid element:
