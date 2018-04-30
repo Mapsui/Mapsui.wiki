@@ -68,7 +68,7 @@ In Resources/layout/Main.axml add Mapsui.UI.Android.MapControl:
 ```
 ### Step 4
 
-In MainActivty.cs add after SetContentView(Resource.Layout.Main):
+In MainActivty.cs add MapControl after SetContentView(Resource.Layout.Main):
 
 ```
 protected override void OnCreate(Bundle savedInstanceState)
