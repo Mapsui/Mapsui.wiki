@@ -1,5 +1,2 @@
-Hi! Welcome to the Mapsui wiki.
-
-Please take a look at the [getting started page](https://github.com/pauldendulk/Mapsui/wiki/Getting-Started-with-Mapsui).
-
+The wiki is gone and has moved here: [http://mapsui.github.io/Mapsui](http://mapsui.github.io/Mapsui).
 
